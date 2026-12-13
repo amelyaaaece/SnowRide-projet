@@ -1,0 +1,44 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 4
+Chemin du fichier > donnees/erreurs/e01_piste_qui_monte.txt
+[!] Fichier refusé. Ligne 31 : la piste P06 monte (H15)
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 4
+Chemin du fichier > donnees/erreurs/e09_niveau_invalide.txt
+[!] Fichier refusé. Ligne 38 : niveau inconnu : VIOLETTE
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

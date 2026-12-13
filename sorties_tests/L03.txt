@@ -1,0 +1,14 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 9
+[!] Saisie invalide : entrez un nombre entre 0 et 3.
+Votre choix > abc
+[!] Saisie invalide : entrez un nombre entre 0 et 3.
+Votre choix > 0
+Au revoir !

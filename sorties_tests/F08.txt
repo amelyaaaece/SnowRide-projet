@@ -1,0 +1,73 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 3
+Val Neige chargé : 10 lieux, 14 pistes, 8 remontées, 7 services.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 3
+Identifiant > admin
+Mot de passe > neige2026
+Bienvenue admin.
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 1
+Identifiant de la piste ou de la remontée (ex : P01, R06) > P01
+1 ouvrir, 2 fermer > 2
+Le Mur est maintenant fermé(e).
+Conseil : lancez l'analyse d'accessibilité (choix 3) pour voir l'effet de cette fermeture.
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 1
+Identifiant de la piste ou de la remontée (ex : P01, R06) > P01
+1 ouvrir, 2 fermer > 2
+[!] Avertissement : Le Mur est déjà fermé(e).
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

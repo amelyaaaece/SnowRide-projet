@@ -1,0 +1,32 @@
+# Petit domaine du rendu 2 (figure 1) : résultats vérifiables à la main
+[DOMAINE]
+Mini;Domaine d'exemple du rendu 2
+
+[LIEUX]
+# id;nom;altitude_m;type;zone
+FRONT;Front de neige;1650;FRONT_DE_NEIGE;Bas
+CROIX;Croisement;1800;CROISEMENT;Bas
+LAC;Lac;1900;GARE;Haut
+COL;Col;2100;GARE;Haut
+SOMMET;Sommet;2600;GARE;Haut
+
+[PISTES]
+# id;nom;depart;arrivee;niveau;type;longueur_m;etat
+P1;Les Crêtes;SOMMET;COL;BLEUE;CLASSIQUE;1800;OUVERT
+P2;Le Lac;SOMMET;LAC;ROUGE;CLASSIQUE;2100;OUVERT
+P3;Le Mur;SOMMET;LAC;NOIRE;BOSSES;1400;OUVERT
+P4;La Douce;COL;CROIX;VERTE;CLASSIQUE;1500;OUVERT
+P5;Les Sapins;LAC;CROIX;BLEUE;CLASSIQUE;900;OUVERT
+P6;Retour station;CROIX;FRONT;VERTE;LIAISON;1200;OUVERT
+
+[REMONTEES]
+# id;nom;depart;arrivee;type;duree_trajet_min;attente_moy_min;capacite_skieurs_par_h;descente_autorisee;etat
+R1;Télésiège du Col;FRONT;COL;TELESIEGE;7;3;1800;NON;OUVERT
+R2;Télécabine du Sommet;FRONT;SOMMET;TELECABINE;9;4;2000;OUI;OUVERT
+R3;Téléski du Lac;LAC;SOMMET;TELESKI;5;2;900;NON;OUVERT
+
+[SERVICES]
+# id;nom;type;lieu;etat
+S1;Sanitaires du front de neige;SANITAIRES;FRONT;OUVERT
+S2;Salle hors-sac du Col;SALLE_HORS_SAC;COL;OUVERT
+S3;Restaurant du Sommet;RESTAURANT;SOMMET;FERME

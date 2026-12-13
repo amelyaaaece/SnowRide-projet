@@ -1,0 +1,67 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 1
+Mini chargé : 5 lieux, 6 pistes, 3 remontées, 3 services.
+
+=== Menu principal - Mini ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 4
+Lieu de départ (identifiant ou nom) > FRONT
+Durée maximale en minutes (1 à 600) > 0
+[!] Saisie invalide : entrez un nombre entre 1 et 600.
+Durée maximale en minutes (1 à 600) > -5
+[!] Saisie invalide : entrez un nombre entre 1 et 600.
+Durée maximale en minutes (1 à 600) > 30
+Revenir au point de départ ? (1 oui, 2 non) > 1
+Parcours de glisse depuis Front de neige (niveau NOIRE) :
+   1. Télécabine du Sommet           (remontée TELECABINE)         13,0 min
+   2. Le Mur                         (piste NOIRE, 1400 m)          4,1 min
+   3. Les Sapins                     (piste BLEUE, 900 m)           2,6 min
+   4. Retour station                 (piste VERTE, 1200 m)          4,2 min
+Total : 23,8 min, 1 remontée(s), 3,5 km skiés
+Descentes : 3 (retour au point de départ)
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Mini ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

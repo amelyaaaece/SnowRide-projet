@@ -1,0 +1,98 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 2
+Les Trois Combes chargé : 22 lieux, 36 pistes, 17 remontées, 12 services.
+
+=== Menu principal - Les Trois Combes ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 3
+Lieu de départ (identifiant ou nom) > POINTE_EST
+Lieu d'arrivée (identifiant ou nom) > BOIS
+Itinéraire Pointe de l'Est -> Gare des Bois (niveau NOIRE) :
+   1. Le Mur de l'Est                (piste NOIRE, 1500 m)          4,3 min
+   2. La Combe Rouge                 (piste ROUGE, 1300 m)          3,4 min
+   3. Le Raccourci                   (piste ROUGE, 1200 m)          3,2 min
+   4. Le Chemin du Torrent           (piste VERTE, 800 m)           2,8 min
+   5. Téléski du Carrefour           (remontée TELESKI)             6,0 min
+Total : 19,7 min, 1 remontée(s), 4,8 km skiés
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 6
+Niveau maximum (1 verte, 2 bleue, 3 rouge, 4 noire) > 4
+Critère (1 plus rapide, 2 plus court, 3 moins de remontées, 4 multicritère) > 4
+Poids de la durée a (0 à 10) > 1
+Poids d'une remontée b (0 à 60) > 5
+Types de piste à éviter (ex : SNOWPARK,BOSSES ; vide = aucun) > 
+Critères enregistrés.
+
+=== Espace usager - niveau max NOIRE, critère MULTICRITERE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 3
+Lieu de départ (identifiant ou nom) > POINTE_EST
+Lieu d'arrivée (identifiant ou nom) > BOIS
+Itinéraire Pointe de l'Est -> Gare des Bois (niveau NOIRE) :
+   1. La Liaison Est                 (piste BLEUE, 900 m)           2,6 min
+   2. Le Balcon                      (piste BLEUE, 900 m)           2,6 min
+   3. La Cabane                      (piste ROUGE, 1400 m)          3,7 min
+   4. Les Marmottes                  (piste BLEUE, 1000 m)          2,9 min
+   5. Le Lac Bleu                    (piste BLEUE, 1200 m)          3,5 min
+   6. Le Chemin du Nord              (piste VERTE, 1300 m)          4,5 min
+Total : 19,8 min, 0 remontée(s), 6,7 km skiés
+
+=== Espace usager - niveau max NOIRE, critère MULTICRITERE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Les Trois Combes ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

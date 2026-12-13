@@ -1,0 +1,91 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 3
+Val Neige chargé : 10 lieux, 14 pistes, 8 remontées, 7 services.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 3
+Identifiant > admin
+Mot de passe > neige2026
+Bienvenue admin.
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 5
+Remontée à améliorer (ex : R06) > R06
+1 changer la capacité (augmenter / remplacer), 2 doubler la remontée > 1
+Nouvelle capacité en skieurs/h > 3000
+Destination étudiée (identifiant ou nom) > SOMMET
+
+=== Simulation d'une amélioration ===
+Scénario : Télésiège du Sommet à 3000 skieurs/h
+  Débit actuel   : 1800 skieurs/h, goulots : Télésiège du Sommet (1200), Téléphérique du Glacier (600)
+  Débit simulé   : 3600 skieurs/h, goulots : Télésiège du Sommet (3000), Téléphérique du Glacier (600)
+  Gain           : +1800 skieurs/h
+  (simulation sur une copie : le domaine réel n'est pas modifié)
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 4
+Destination étudiée (identifiant ou nom) > SOMMET
+
+=== Saturation des remontées ===
+Débit maximal Front de neige -> Sommet : 1800 skieurs/h
+  Remontée                        Capacité   Flot   Taux
+  Télécabine du Plateau               2800   1200    42%
+  Télésiège de la Forêt               1800    600    33%
+  Téléski du Col                       900    600    66%
+  Télésiège du Lac                    1200      0     0%
+  Télésiège des Crêtes                2400   1200    50%
+  Télésiège du Sommet                 1200   1200   100%  <- saturée
+  Téléphérique du Glacier              600    600   100%  <- saturée
+  Téléski de la Combe                  800      0     0%
+Goulots d'étranglement : Télésiège du Sommet (1200), Téléphérique du Glacier (600)
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

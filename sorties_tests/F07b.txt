@@ -1,0 +1,43 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 3
+Val Neige chargé : 10 lieux, 14 pistes, 8 remontées, 7 services.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 3
+Identifiant > admin
+Mot de passe > a
+[!] Identifiant ou mot de passe incorrect (essai 1/3).
+Identifiant > admin
+Mot de passe > b
+[!] Identifiant ou mot de passe incorrect (essai 2/3).
+Identifiant > admin
+Mot de passe > c
+[!] Identifiant ou mot de passe incorrect (essai 3/3).
+[!] Trop d'essais : retour au menu principal.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

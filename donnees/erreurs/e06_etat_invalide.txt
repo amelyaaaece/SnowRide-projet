@@ -1,0 +1,60 @@
+# ==========================================================
+#  Domaine fictif « Val Neige » — jeu de données SnowRide
+#  Lignes commençant par # = commentaires ; séparateur = ;
+#  Chaque section commence par une ligne [NOM_SECTION]
+# ==========================================================
+
+[DOMAINE]
+# nom;station
+Val Neige;Station fictive de test
+
+[LIEUX]
+# id;nom;altitude_m;type;zone
+FRONT;Front de neige;1600;FRONT_DE_NEIGE;Bas
+FORET;Gare de la Forêt;1750;GARE;Bas
+CROIX;Croisement des Sapins;1800;CROISEMENT;Bas
+LAC;Lac Blanc;1900;GARE;Plateau
+PLATEAU;Plateau;1950;GARE;Plateau
+COMBE;La Combe;2000;CROISEMENT;Plateau
+COL;Col du Loup;2150;GARE;Haut
+CRETE;Les Crêtes;2400;GARE;Haut
+SOMMET;Sommet;2700;GARE;Haut
+GLACIER;Glacier;2950;GARE;Haut
+
+[PISTES]
+# id;nom;depart;arrivee;niveau;type;longueur_m;etat
+P01;Le Mur;SOMMET;CRETE;NOIRE;BOSSES;1400;OUVERT
+P02;La Corniche;SOMMET;CRETE;ROUGE;CLASSIQUE;2100;OUVERT
+P03;Les Balcons;CRETE;PLATEAU;BLEUE;CLASSIQUE;2600;OUVERT
+P04;La Combe Rouge;CRETE;COMBE;ROUGE;CLASSIQUE;1500;OUVERT
+P05;Le Vallon;COMBE;LAC;BLEUE;CLASSIQUE;1100;OUVERT
+P06;Le Belvédère;PLATEAU;LAC;VERTE;CLASSIQUE;700;OUVERT
+P07;Les Sapins;LAC;CROIX;BLEUE;CLASSIQUE;1300;OUVERT
+P08;Retour Station;CROIX;FRONT;VERTE;LIAISON;900;OUVERT
+P09;Le Loup;COL;LAC;ROUGE;CLASSIQUE;1800;OUVERT
+P10;La Clairière;COL;FORET;BLEUE;CLASSIQUE;2000;OUVERT
+P11;Le Chemin des Bois;FORET;FRONT;VERTE;LIAISON;1000;FERMEE
+P12;La Glacière;GLACIER;SOMMET;BLEUE;CLASSIQUE;1600;OUVERT
+P13;Le Couloir;GLACIER;COL;NOIRE;CLASSIQUE;2200;OUVERT
+P14;Le Snowpark;PLATEAU;CROIX;BLEUE;SNOWPARK;1200;OUVERT
+
+[REMONTEES]
+# id;nom;depart;arrivee;type;duree_trajet_min;attente_moy_min;capacite_skieurs_par_h;descente_autorisee;etat
+R01;Télécabine du Plateau;FRONT;PLATEAU;TELECABINE;8;4;2800;OUI;OUVERT
+R02;Télésiège de la Forêt;FRONT;FORET;TELESIEGE;6;3;1800;NON;OUVERT
+R03;Téléski du Col;FORET;COL;TELESKI;9;5;900;NON;OUVERT
+R04;Télésiège du Lac;LAC;CRETE;TELESIEGE;10;4;1200;NON;OUVERT
+R05;Télésiège des Crêtes;PLATEAU;CRETE;TELESIEGE;7;3;2400;NON;OUVERT
+R06;Télésiège du Sommet;CRETE;SOMMET;TELESIEGE;9;6;1200;NON;OUVERT
+R07;Téléphérique du Glacier;COL;GLACIER;TELEPHERIQUE;6;10;600;OUI;OUVERT
+R08;Téléski de la Combe;COMBE;COL;TELESKI;5;2;800;NON;OUVERT
+
+[SERVICES]
+# id;nom;type;lieu;etat
+S01;Accueil du front de neige;SANITAIRES;FRONT;OUVERT
+S02;Poste de secours principal;POSTE_SECOURS;FRONT;OUVERT
+S03;Restaurant La Luge;RESTAURANT;FRONT;OUVERT
+S04;Salle hors-sac du Plateau;SALLE_HORS_SAC;PLATEAU;OUVERT
+S05;Restaurant du Plateau;RESTAURANT;PLATEAU;OUVERT
+S06;Poste de secours des Crêtes;POSTE_SECOURS;CRETE;OUVERT
+S07;Sanitaires du Lac;SANITAIRES;LAC;FERME

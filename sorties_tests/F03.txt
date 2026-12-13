@@ -1,0 +1,97 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 3
+Val Neige chargé : 10 lieux, 14 pistes, 8 remontées, 7 services.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Ce qui est ouvert - Val Neige ===
+Lieux :
+  FRONT      Front de neige              1600 m  (Bas)
+  FORET      Gare de la Forêt            1750 m  (Bas)
+  CROIX      Croisement des Sapins       1800 m  (Bas)
+  LAC        Lac Blanc                   1900 m  (Plateau)
+  PLATEAU    Plateau                     1950 m  (Plateau)
+  COMBE      La Combe                    2000 m  (Plateau)
+  COL        Col du Loup                 2150 m  (Haut)
+  CRETE      Les Crêtes                  2400 m  (Haut)
+  SOMMET     Sommet                      2700 m  (Haut)
+  GLACIER    Glacier                     2950 m  (Haut)
+Pistes :
+  P01  Le Mur                   NOIRE  BOSSES    SOMMET     -> CRETE       1400 m  ouvert
+  P02  La Corniche              ROUGE  CLASSIQUE SOMMET     -> CRETE       2100 m  ouvert
+  P03  Les Balcons              BLEUE  CLASSIQUE CRETE      -> PLATEAU     2600 m  ouvert
+  P04  La Combe Rouge           ROUGE  CLASSIQUE CRETE      -> COMBE       1500 m  ouvert
+  P05  Le Vallon                BLEUE  CLASSIQUE COMBE      -> LAC         1100 m  ouvert
+  P06  Le Belvédère             VERTE  CLASSIQUE PLATEAU    -> LAC          700 m  ouvert
+  P07  Les Sapins               BLEUE  CLASSIQUE LAC        -> CROIX       1300 m  ouvert
+  P08  Retour Station           VERTE  LIAISON   CROIX      -> FRONT        900 m  ouvert
+  P09  Le Loup                  ROUGE  CLASSIQUE COL        -> LAC         1800 m  ouvert
+  P10  La Clairière             BLEUE  CLASSIQUE COL        -> FORET       2000 m  ouvert
+  P11  Le Chemin des Bois       VERTE  LIAISON   FORET      -> FRONT       1000 m  ouvert
+  P12  La Glacière              BLEUE  CLASSIQUE GLACIER    -> SOMMET      1600 m  ouvert
+  P13  Le Couloir               NOIRE  CLASSIQUE GLACIER    -> COL         2200 m  ouvert
+  P14  Le Snowpark              BLEUE  SNOWPARK  PLATEAU    -> CROIX       1200 m  ouvert
+Remontées :
+  R01  Télécabine du Plateau        TELECABINE   FRONT      -> PLATEAU    2800 sk/h  ouvert
+  R02  Télésiège de la Forêt        TELESIEGE    FRONT      -> FORET      1800 sk/h  ouvert
+  R03  Téléski du Col               TELESKI      FORET      -> COL         900 sk/h  ouvert
+  R04  Télésiège du Lac             TELESIEGE    LAC        -> CRETE      1200 sk/h  ouvert
+  R05  Télésiège des Crêtes         TELESIEGE    PLATEAU    -> CRETE      2400 sk/h  ouvert
+  R06  Télésiège du Sommet          TELESIEGE    CRETE      -> SOMMET     1200 sk/h  ouvert
+  R07  Téléphérique du Glacier      TELEPHERIQUE COL        -> GLACIER     600 sk/h  ouvert
+  R08  Téléski de la Combe          TELESKI      COMBE      -> COL         800 sk/h  ouvert
+Services :
+  S01  Accueil du front de neige      SANITAIRES      FRONT      ouvert
+  S02  Poste de secours principal     POSTE_SECOURS   FRONT      ouvert
+  S03  Restaurant La Luge             RESTAURANT      FRONT      ouvert
+  S04  Salle hors-sac du Plateau      SALLE_HORS_SAC  PLATEAU    ouvert
+  S05  Restaurant du Plateau          RESTAURANT      PLATEAU    ouvert
+  S06  Poste de secours des Crêtes    POSTE_SECOURS   CRETE      ouvert
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

@@ -1,0 +1,3 @@
+# Comptes des gestionnaires (H8) : identifiant;motdepasse
+admin;neige2026
+pisteur;secours74

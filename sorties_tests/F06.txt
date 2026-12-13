@@ -1,0 +1,70 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 1
+Mini chargé : 5 lieux, 6 pistes, 3 remontées, 3 services.
+
+=== Menu principal - Mini ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 6
+Niveau maximum (1 verte, 2 bleue, 3 rouge, 4 noire) > 2
+Critère (1 plus rapide, 2 plus court, 3 moins de remontées, 4 multicritère) > 1
+Types de piste à éviter (ex : SNOWPARK,BOSSES ; vide = aucun) > 
+Critères enregistrés.
+
+=== Espace usager - niveau max BLEUE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 3
+Lieu de départ (identifiant ou nom) > FRONT
+Lieu d'arrivée (identifiant ou nom) > LAC
+[!] Aucun itinéraire avec vos critères (niveau maximum BLEUE). Un itinéraire existe si vous les assouplissez.
+
+=== Espace usager - niveau max BLEUE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Mini ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

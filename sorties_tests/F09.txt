@@ -1,0 +1,96 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 3
+Val Neige chargé : 10 lieux, 14 pistes, 8 remontées, 7 services.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 3
+Identifiant > admin
+Mot de passe > neige2026
+Bienvenue admin.
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 2
+Identifiant du service (ex : S07) > S07
+1 ouvrir, 2 fermer > 1
+Sanitaires du Lac est maintenant ouvert.
+
+=== Espace gestionnaire - Val Neige ===
+  1  Ouvrir / fermer une piste ou une remontée
+  2  Ouvrir / fermer un service
+  3  Analyser l'accessibilité
+  4  Analyser la saturation (F15)
+  5  Simuler une amélioration (F16)
+  6  Sauvegarder l'état du domaine
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 5
+
+=== Type de service ===
+  1  SALLE_HORS_SAC
+  2  SANITAIRES
+  3  POSTE_SECOURS
+  4  RESTAURANT
+  0  Retour / Quitter
+Votre choix > 2
+Vous êtes à (identifiant ou nom) > LAC
+Le service SANITAIRES le plus proche est sur place, à Lac Blanc (0 min).
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !

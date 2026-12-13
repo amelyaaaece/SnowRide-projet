@@ -1,0 +1,69 @@
+
+=== SnowRide - gestion d'un domaine skiable ===
+
+=== Menu principal (aucun domaine chargé) ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 1
+
+=== Choisir un domaine ===
+  1  mini.txt
+  2  trois_combes.txt
+  3  val_neige.txt
+  4  Autre fichier (saisir le chemin)
+  0  Retour / Quitter
+Votre choix > 3
+Val Neige chargé : 10 lieux, 14 pistes, 8 remontées, 7 services.
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 2
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 4
+Lieu de départ (identifiant ou nom) > FRONT
+Durée maximale en minutes (1 à 600) > 60
+Revenir au point de départ ? (1 oui, 2 non) > 1
+Parcours de glisse depuis Front de neige (niveau NOIRE) :
+   1. Télécabine du Plateau          (remontée TELECABINE)         12,0 min
+   2. Le Belvédère                   (piste VERTE, 700 m)           2,4 min
+   3. Les Sapins                     (piste BLEUE, 1300 m)          3,8 min
+   4. Retour Station                 (piste VERTE, 900 m)           3,1 min
+   5. Télécabine du Plateau          (remontée TELECABINE)         12,0 min
+   6. Le Belvédère                   (piste VERTE, 700 m)           2,4 min
+   7. Les Sapins                     (piste BLEUE, 1300 m)          3,8 min
+   8. Retour Station                 (piste VERTE, 900 m)           3,1 min
+   9. Télésiège de la Forêt          (remontée TELESIEGE)           9,0 min
+  10. Le Chemin des Bois             (piste VERTE, 1000 m)          3,5 min
+Total : 55,1 min, 3 remontée(s), 6,8 km skiés
+Descentes : 7 (retour au point de départ)
+
+=== Espace usager - niveau max NOIRE, critère DUREE ===
+  1  Consulter le domaine
+  2  Voir ce qui est ouvert
+  3  Rechercher un itinéraire
+  4  Rechercher un parcours de glisse
+  5  Service ouvert le plus proche
+  6  Modifier mes critères
+  0  Retour / Quitter
+Votre choix > 0
+
+=== Menu principal - Val Neige ===
+  1  Choisir un domaine
+  2  Espace usager (borne)
+  3  Espace gestionnaire
+  0  Retour / Quitter
+Votre choix > 0
+Au revoir !
